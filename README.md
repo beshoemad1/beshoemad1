@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=170&section=header&text=Besho%20Emad&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Data%20Science%20%7C%20ML%20%7C%20NLP%20%7C%20Data%20Analysis&descAlignY=60&descSize=16" alt="Besho Emad" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=180&section=header&text=Besho%20Emad&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Data%20Science%20%7C%20ML%20%7C%20NLP%20%7C%20Data%20Analysis&descAlignY=58&descSize=16&animation=fadeIn" alt="Besho Emad" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=1F6FEB&center=true&vCenter=true&width=600&lines=Data+Science+%7C+Machine+Learning+%7C+NLP;Python+%C2%B7+Pandas+%C2%B7+scikit-learn+%C2%B7+Power+BI;Currently+learning+PyTorch+%26+Hugging+Face" alt="Data Science, Machine Learning, NLP" />
 
 Data scientist in Cairo, Egypt. I work with machine learning, NLP and data analysis.
 
@@ -28,3 +30,9 @@ Data scientist in Cairo, Egypt. I work with machine learning, NLP and data analy
 | --- | --- |
 | [data-analysis-projects](https://github.com/beshoemad1/data-analysis-projects) | Sales, banking, hospital and Netflix analysis with Power BI and Python |
 | [machine-learning-projects](https://github.com/beshoemad1/machine-learning-projects) | Titanic survival and Sonar rock vs mine classification |
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,100:0d1117&height=120&section=footer" alt="" />
+
+</div>
