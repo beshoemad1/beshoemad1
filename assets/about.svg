@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 170" width="1200" height="170" role="img" aria-label="About me: Data scientist in Cairo, Egypt. I work with machine learning, NLP and data analysis to build intelligent solutions.">
+  <defs>
+    <filter id="sha" x="-4%" y="-12%" width="108%" height="130%">
+      <feDropShadow dx="0" dy="5" stdDeviation="10" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+  <rect x="1" y="1" width="1198" height="168" rx="18" fill="#0f172a" stroke="#1e293b" filter="url(#sha)"/>
+  <rect x="36" y="32" width="5" height="26" rx="2.5" fill="#8b5cf6"/>
+  <text x="56" y="53" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="25" font-weight="700" fill="#f1f5f9">About Me</text>
+  <text x="36" y="100" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" fill="#94a3b8">Data scientist in Cairo, Egypt. I work with machine learning, NLP and data analysis</text>
+  <text x="36" y="130" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" fill="#94a3b8">to build intelligent solutions.</text>
+</svg>
