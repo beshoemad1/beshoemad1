@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Besho Emad - Data Science, Machine Learning, NLP, Data Analysis">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a1330"/>
+      <stop offset="0.5" stop-color="#17235c"/>
+      <stop offset="1" stop-color="#3b1d78"/>
+    </linearGradient>
+    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#7dd3fc" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.7" fill="#93c5fd" opacity="0.4"/>
+    </pattern>
+    <clipPath id="round"><rect x="0" y="0" width="1200" height="300" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#round)">
+    <rect width="1200" height="300" fill="url(#bg)"/>
+    <rect x="0" y="0" width="300" height="300" fill="url(#dots)"/>
+    <path d="M0 214 C 140 176, 290 258, 470 226 C 640 196, 780 252, 930 224 C 1060 200, 1130 232, 1200 214 L1200 300 L0 300 Z" fill="#1e3a8a" opacity="0.6"/>
+    <path d="M0 250 C 160 220, 330 282, 510 252 C 690 222, 830 278, 990 250 C 1100 232, 1150 254, 1200 244 L1200 300 L0 300 Z" fill="#312e81" opacity="0.8"/>
+    <rect x="-320" y="0" width="320" height="300" fill="url(#sweep)">
+      <animate attributeName="x" from="-320" to="1200" dur="11s" repeatCount="indefinite"/>
+    </rect>
+    <g fill="#e0f2fe">
+      <circle cx="180" cy="70" r="2.5" opacity="0.3"><animate attributeName="opacity" values="0.15;0.85;0.15" dur="4s" repeatCount="indefinite"/></circle>
+      <circle cx="240" cy="150" r="2" opacity="0.3"><animate attributeName="opacity" values="0.85;0.15;0.85" dur="5s" repeatCount="indefinite"/></circle>
+      <circle cx="120" cy="230" r="2.5" opacity="0.3"><animate attributeName="opacity" values="0.2;0.9;0.2" dur="6s" repeatCount="indefinite"/></circle>
+      <circle cx="620" cy="60" r="2" opacity="0.2"><animate attributeName="opacity" values="0.1;0.7;0.1" dur="7s" repeatCount="indefinite"/></circle>
+    </g>
+    <g transform="translate(0 0)">
+      <animateTransform attributeName="transform" type="translate" values="0 0; 0 -7; 0 0" dur="7s" repeatCount="indefinite"/>
+      <g transform="translate(965 88)" fill="none" stroke="#c7d2fe" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" opacity="0.9">
+        <rect x="0" y="0" width="150" height="100" rx="12"/>
+        <path d="M-22 122 L172 122"/>
+        <path d="M42 34 L18 56 L42 78"/>
+        <path d="M108 34 L132 56 L108 78"/>
+        <path d="M88 26 L62 86"/>
+      </g>
+    </g>
+    <text x="70" y="142" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="66" font-weight="700" fill="#ffffff" letter-spacing="1">Besho Emad</text>
+    <text x="72" y="192" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="400" fill="#c7d2fe" letter-spacing="0.5">Data Science  |  ML  |  NLP  |  Data Analysis</text>
+  </g>
+</svg>
