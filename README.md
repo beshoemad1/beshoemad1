@@ -19,14 +19,10 @@ Data scientist in Cairo, Egypt. I work with machine learning, NLP and data analy
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/beshoemad1/data-analysis-projects"><img src="https://opengraph.githubassets.com/1/beshoemad1/data-analysis-projects" alt="data-analysis-projects" width="100%" /></a>
-      <b>data-analysis-projects</b><br />
-      Sales, banking, hospital and Netflix analysis with Power BI and Python
+      <a href="https://github.com/beshoemad1/data-analysis-projects"><img src="assets/project-data.svg" alt="data-analysis-projects" width="100%" /></a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/beshoemad1/machine-learning-projects"><img src="https://opengraph.githubassets.com/1/beshoemad1/machine-learning-projects" alt="machine-learning-projects" width="100%" /></a>
-      <b>machine-learning-projects</b><br />
-      Titanic survival and Sonar rock vs mine classification
+      <a href="https://github.com/beshoemad1/machine-learning-projects"><img src="assets/project-ml.svg" alt="machine-learning-projects" width="100%" /></a>
     </td>
   </tr>
 </table>
