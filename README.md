@@ -10,7 +10,7 @@
 
 <p><img src="assets/stats.svg" alt="3 repositories, 0 followers, 0 following. Cairo, Egypt. Data Science and Machine Learning" width="100%" /></p>
 
-<p><a href="https://github.com/beshoemad1?tab=repositories"><img src="assets/projects-header.svg" alt="Projects - View all" width="100%" /></a></p>
+<p><a href="https://github.com/beshoemad1?tab=repositories"><img src="assets/projects-bar.svg" alt="Projects - View all" width="100%" /></a></p>
 
 <table>
   <tr>
