@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=180&section=header&text=Besho%20Emad&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Data%20Science%20%7C%20ML%20%7C%20NLP%20%7C%20Data%20Analysis&descAlignY=58&descSize=16&animation=fadeIn" alt="Besho Emad" />
+<img src="assets/banner.svg" alt="Besho Emad - Data Science | ML | NLP | Data Analysis" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=1F6FEB&center=true&vCenter=true&width=600&lines=Data+Science+%7C+Machine+Learning+%7C+NLP;Python+%C2%B7+Pandas+%C2%B7+scikit-learn+%C2%B7+Power+BI;Currently+learning+PyTorch+%26+Hugging+Face" alt="Data Science, Machine Learning, NLP" />
 
@@ -10,29 +10,23 @@ Data scientist in Cairo, Egypt. I work with machine learning, NLP and data analy
 
 </div>
 
-## Tools I use
+<img src="assets/card-tools.svg" alt="Tools I use: Python, Pandas, scikit-learn, Jupyter, Power BI" width="100%" />
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-
-## Currently learning
-
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![NLP](https://img.shields.io/badge/NLP-1f6feb?style=flat-square)
+<img src="assets/card-learning.svg" alt="Currently learning: PyTorch, Hugging Face, NLP" width="100%" />
 
 ## Projects
 
-| Project | What it is |
-| --- | --- |
-| [data-analysis-projects](https://github.com/beshoemad1/data-analysis-projects) | Sales, banking, hospital and Netflix analysis with Power BI and Python |
-| [machine-learning-projects](https://github.com/beshoemad1/machine-learning-projects) | Titanic survival and Sonar rock vs mine classification |
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,100:0d1117&height=120&section=footer" alt="" />
-
-</div>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/beshoemad1/data-analysis-projects"><img src="https://opengraph.githubassets.com/1/beshoemad1/data-analysis-projects" alt="data-analysis-projects" width="100%" /></a>
+      <b>data-analysis-projects</b><br />
+      Sales, banking, hospital and Netflix analysis with Power BI and Python
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/beshoemad1/machine-learning-projects"><img src="https://opengraph.githubassets.com/1/beshoemad1/machine-learning-projects" alt="machine-learning-projects" width="100%" /></a>
+      <b>machine-learning-projects</b><br />
+      Titanic survival and Sonar rock vs mine classification
+    </td>
+  </tr>
+</table>
