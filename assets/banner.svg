@@ -37,9 +37,9 @@
       <circle cx="1030" cy="96" r="5" fill="#8b5cf6" opacity="0.7"/>
       <circle cx="1104" cy="140" r="4" fill="#60a5fa" opacity="0.7"/>
       <circle cx="1064" cy="196" r="4" fill="#a78bfa" opacity="0.7"/>
-      <path d="M1030 96 L1104 140 L1064 196"/>
+      <path d="M1030 96 L1104 140 L1064 196" fill="none"/>
     </g>
-    <text x="600" y="132" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="70" font-weight="700">Besho <tspan fill="url(#nameGrad)">Emad</tspan></text>
+    <text x="600" y="132" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="70" font-weight="700" fill="#ffffff">Besho <tspan fill="url(#nameGrad)">Emad</tspan></text>
     <text x="600" y="180" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" fill="#cbd5e1">Data Scientist  |  ML  |  NLP  |  Data Analysis</text>
     <g>
       <line x1="398" y1="222" x2="470" y2="222" stroke="url(#nameGrad)" stroke-width="2" opacity="0.8"/>
