@@ -1,22 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 240" width="590" height="240" role="img" aria-label="machine-learning-projects: Titanic survival and Sonar rock vs mine classification">
-  <defs>
-    <filter id="shp2" x="-6%" y="-10%" width="112%" height="130%">
-      <feDropShadow dx="0" dy="5" stdDeviation="10" flood-color="#000000" flood-opacity="0.45"/>
-    </filter>
-    <style>
-      .chip{animation: float 5s ease-in-out infinite}
-      .c2{animation-delay:.6s}.c3{animation-delay:1.2s}
-      @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
-    </style>
-  </defs>
-  <rect x="1" y="1" width="588" height="238" rx="18" fill="#0f172a" stroke="#1e293b" filter="url(#shp2)"/>
-  <rect x="30" y="30" width="5" height="24" rx="2.5" fill="#8b5cf6"/>
-  <text x="50" y="50" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#f1f5f9">machine-learning-projects</text>
-  <text x="30" y="92" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#94a3b8">Titanic survival and Sonar rock</text>
-  <text x="30" y="116" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#94a3b8">vs mine classification</text>
-  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600">
-    <g class="chip"><rect x="30" y="152" width="132" height="40" rx="9" fill="#F7931E"/><text x="96" y="178" fill="#ffffff" text-anchor="middle">scikit-learn</text></g>
-    <g class="chip c2"><rect x="174" y="152" width="98" height="40" rx="9" fill="#3776AB"/><text x="223" y="178" fill="#ffffff" text-anchor="middle">Python</text></g>
-    <g class="chip c3"><rect x="284" y="152" width="152" height="40" rx="9" fill="#6A38C2"/><text x="360" y="178" fill="#ffffff" text-anchor="middle">Classification</text></g>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 180" width="490" height="180"><defs><linearGradient id="th" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f1b3d"/><stop offset="1" stop-color="#1b1450"/></linearGradient></defs>
+<rect x=".5" y=".5" width="489" height="179" rx="14" fill="#0b1120" stroke="#222c47"/>
+<rect x="22" y="26" width="100" height="100" rx="12" fill="url(#th)" stroke="#2a3558"/><g transform="translate(22,26)" stroke="#60a5fa" stroke-opacity=".7" stroke-width="1.4"><line x1="18" y1="22" x2="50" y2="14"/><line x1="18" y1="22" x2="50" y2="50"/><line x1="18" y1="50" x2="50" y2="14"/><line x1="18" y1="50" x2="50" y2="50"/><line x1="18" y1="78" x2="50" y2="50"/><line x1="18" y1="78" x2="50" y2="86"/><line x1="18" y1="50" x2="50" y2="86"/><line x1="50" y1="14" x2="82" y2="50"/><line x1="50" y1="50" x2="82" y2="50"/><line x1="50" y1="86" x2="82" y2="50"/><g stroke="none"><circle cx="18" cy="22" r="5" fill="#93c5fd"/><circle cx="18" cy="50" r="5" fill="#93c5fd"/><circle cx="18" cy="78" r="5" fill="#93c5fd"/><circle cx="50" cy="14" r="5" fill="#a78bfa"/><circle cx="50" cy="50" r="5" fill="#a78bfa"/><circle cx="50" cy="86" r="5" fill="#a78bfa"/><circle cx="82" cy="50" r="7" fill="#fff"><animate attributeName="opacity" values="1;.5;1" dur="2s" repeatCount="indefinite"/></circle></g></g>
+<text x="136" y="50" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#f1f5f9">machine-learning-projects</text>
+<text x="136" y="78" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" fill="#94a3b8">Classification projects: Titanic survival</text><text x="136" y="98" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" fill="#94a3b8">and Sonar rock vs mine.</text>
+<rect x="136" y="112" width="70" height="26" rx="13" fill="#111a30" stroke="#2a3558"/><text x="171" y="130" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#c7d2fe">Python</text><rect x="213.6" y="112" width="115" height="26" rx="13" fill="#111a30" stroke="#2a3558"/><text x="271" y="130" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#c7d2fe">Scikit-learn</text><rect x="336.79999999999995" y="112" width="39" height="26" rx="13" fill="#111a30" stroke="#2a3558"/><text x="356" y="130" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#c7d2fe">ML</text>
+<circle cx="36" cy="158" r="4" fill="#8b5cf6"/><text x="48" y="163" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#94a3b8">Public repository on GitHub</text></svg>
