@@ -28,11 +28,3 @@ Data scientist in Cairo, Egypt. I work with machine learning, NLP and data analy
 | --- | --- |
 | [data-analysis-projects](https://github.com/beshoemad1/data-analysis-projects) | Sales, banking, hospital and Netflix analysis with Power BI and Python |
 | [machine-learning-projects](https://github.com/beshoemad1/machine-learning-projects) | Titanic survival and Sonar rock vs mine classification |
-
-## GitHub stats
-
-<div align="center">
-
-![Besho's GitHub stats](https://github-readme-stats.vercel.app/api?username=beshoemad1&show_icons=true&theme=github_dark&hide_border=true)
-
-</div>
