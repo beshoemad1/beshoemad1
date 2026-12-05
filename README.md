@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Besho Emad - Data Scientist | ML | NLP | Data Analysis" width="100%" />
+<img src="assets/banner2.svg" alt="Besho Emad - Data Scientist | ML | NLP | Data Analysis" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=8B5CF6&center=true&vCenter=true&width=760&lines=Data+Science+%7C+Machine+Learning+%7C+NLP;Python+%C2%B7+Pandas+%C2%B7+NumPy+%C2%B7+Power+BI;Currently+learning+PyTorch+%26+Hugging+Face" alt="Data Science, Machine Learning, NLP" />
 
