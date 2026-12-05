@@ -2,7 +2,7 @@
 
 <img src="assets/banner-dark.svg" alt="Besho Emad - Data Scientist | ML | NLP | Data Analysis" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=8B5CF6&center=true&vCenter=true&width=600&lineswidth=760&lines=Data+Science+%7C+Machine+Learning+%7C+NLP;Python+%C2%B7+Pandas+%C2%B7+NumPy+%C2%B7+Power+BI;Currently+learning+PyTorch+%26+Hugging+Face" alt="Data Science, Machine Learning, NLP" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=8B5CF6&center=true&vCenter=true&width=760&lines=Data+Science+%7C+Machine+Learning+%7C+NLP;Python+%C2%B7+Pandas+%C2%B7+NumPy+%C2%B7+Power+BI;Currently+learning+PyTorch+%26+Hugging+Face" alt="Data Science, Machine Learning, NLP" />
 
 [![My Portfolio](https://img.shields.io/badge/%F0%9F%8C%90_My_Portfolio-6C4CF1?style=for-the-badge)](https://beshoyemad.vercel.app)
 [![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/beshoemad1)
